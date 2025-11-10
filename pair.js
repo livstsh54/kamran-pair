@@ -87,7 +87,7 @@ router.get('/', async (req, res) => {
 ▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 *❸ || Owner =* DR KAMRAN
 ▬▬▬▬▬▬▬▬▬▬▬▬▬▬
-*❹ || Repo =* https://github.com/Zaibi448/ᴋᴀᴍʀᴀɴ-ᴍᴅ-.git
+*❹ || Repo =* https://github.com/KAMRAN-SMD/KAMRAN-MD.git
 ▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 *POWERD BY DR KAMRAN*`; 
                         await sock.sendMessage(sock.user.id, {
@@ -95,8 +95,8 @@ router.get('/', async (req, res) => {
                             contextInfo: {
                                 externalAdReply: {
                                     title: "DR KAMRAN",
-                                    thumbnailUrl: "https://files.catbox.moe/80ntso.jpg",
-                                    sourceUrl: "https://whatsapp.com/channel/0029Vb6Qyym7YSd3VRCxxQ1B",
+                                    thumbnailUrl: "https://files.catbox.moe/ly6553.jpg",
+                                    sourceUrl: "https://whatsapp.com/channel/0029VbAhxYY90x2vgwhXJV3O",
                                     mediaType: 1,
                                     renderLargerThumbnail: true
                                 }  
@@ -125,7 +125,7 @@ router.get('/', async (req, res) => {
                             contextInfo: {
                                 externalAdReply: {
                                     title: "MDR KAMRAN",
-                                    thumbnailUrl: "https://files.catbox.moe/so68jp.jpg",
+                                    thumbnailUrl: "https://files.catbox.moe/ly6553.jpg",
                                     sourceUrl: "https://whatsapp.com/channel/0029VbAhxYY90x2vgwhXJV3O",
                                     mediaType: 2,
                                     renderLargerThumbnail: true,
